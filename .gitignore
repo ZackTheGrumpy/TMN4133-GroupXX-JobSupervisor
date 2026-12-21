@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+jobsupervisor
+backup
+report
+
+# Local logs / OS files
+*.log
+.DS_Store
+Thumbs.db

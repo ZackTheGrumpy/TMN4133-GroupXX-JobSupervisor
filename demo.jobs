@@ -1,0 +1,11 @@
+start backup
+list
+pause 1
+wait 1
+list
+resume 1
+wait 1
+stop 1
+wait 1
+list
+exit
